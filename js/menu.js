@@ -4,8 +4,10 @@ const menu = document.querySelector("#navbarNav");
 document.addEventListener("click", (event) => {
 
     const menuAberto = menu.classList.contains("show");
-
-    if (menuAberto && !navbar.contains(event.target)) {
+    const clickedOutside = !navbar.contains(event.target);
+    const clickedLink = event.target.closest("#navbarNav .nav-link");
+    
+    if (menuAberto && (clickedOutside || clickedLink)) {
 
         const instancia = bootstrap.Collapse.getOrCreateInstance(menu);
 
@@ -14,3 +16,5 @@ document.addEventListener("click", (event) => {
     }
 
 });
+
+
