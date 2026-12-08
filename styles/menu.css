@@ -96,8 +96,12 @@
         margin: 2px;
     }
 
-    .navbar-menu-content .nav-item:not(:last-child) {
+    .navbar-menu-content .nav-item {
         border-bottom: 1px solid var(--color-third);
+    }
+
+    .navbar-menu-content .nav-item.border-none{
+        border: 0px;
     }
 
 }

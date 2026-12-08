@@ -2,24 +2,6 @@
   font-family: var(--font-primary);
 }
 
-body {
-  margin-top: 90px;
-  color: var(--color-black-secondary);
-}
-
-h1 {
-  font-weight: 700;
-  padding-bottom: 10px;
-}
-
-.title {
-  text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
-}
-
-.logo-aguiar {
-  width: 64px;
-}
-
 :root {
   /* colores principais */
   --color-primary: #F3E7D6;
@@ -41,27 +23,136 @@ h1 {
   --font-primary: 'Poppins', sans-serif;
 }
 
-.img {
-  width: 100%;
-  border-radius: 20px;
-}
-
-.btn.btn-servicos {
-  background-color: var(--btn-color);
-  transition: filter 0.25s ease;
-  font-weight: 500;
-  text-transform: uppercase;
-  font-size: 12px;
-  border-radius: 10px;
-  width: 100%;
-  padding: 10px 0px;
-}
-
-.btn-servicos:hover {
-  filter: brightness(0.90);
+body {
+  color: var(--color-black-secondary);
 }
 
 .section-home {
+  margin-top: 90px;
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+}
+
+.title {
+  text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  font-weight: 700;
+  padding-bottom: 10px;
+}
+
+.logo-aguiar {
+  width: 64px;
+}
+
+
+.section-home {
   background-color: var(--color-secondary);
-  padding-top: 30px;
+  padding: 10px;
+}
+
+.text-home {
+  align-content: center;
+}
+
+.text-home p {
+  max-width: 400px;
+  align-content: center;
+}
+
+.btn.btn-servicos {
+  background-color: var(--color-black-secondary);
+  color: var(--color-white);
+  transition: 0.25s ease-in;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 13px;
+  width: 100%;
+  border-radius: 10px;
+  padding: 10px 0px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.btn-servicos .icon {
+  transition: transform 0.3s ease-in-out;
+  font-size: 18px;
+}
+
+
+.btn-servicos:hover {
+  /* filter: brightness(0.90); */
+  color: var(--btn-color);
+  /* background-color: ; */
+}
+
+.btn-servicos:hover .icon {
+  transform: translateX(8px);
+}
+
+.md-hide-links {
+  display: none;
+}
+
+.md-hide-links .bi-instagram {
+  background-color: var(--color-secondary);
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 20px;
+}
+
+
+.img {
+  width: 100%;
+  margin: 30px 0;
+  border-radius: 20px;
+}
+
+@media(min-width: 576px) {
+  .btn.btn-servicos {
+    width: 240px;
+  }
+
+}
+
+@media(min-width: 768px) {
+  .text-home p {
+    font-size: 20px;
+  }
+
+}
+
+@media(min-width: 992px) {
+  .navbar-nav {
+    align-items: center;
+  }
+
+}
+
+@media(min-width: 1200px) {
+  .title {
+    font-size: 48px;
+  }
+
+  .img {
+    max-width: 515px;
+    text-align: center;
+  }
+
+  .text-home p {
+    max-width: 500px;
+  }
+
+  .md-hide-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
 }
